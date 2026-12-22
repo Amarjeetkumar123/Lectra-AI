@@ -1,0 +1,14 @@
+openai
+python-dotenv
+sentence-transformers
+scikit-learn
+numpy
+pandas
+joblib
+faster-whisper
+faiss-cpu
+fastapi
+uvicorn[standard]
+requests
+yt-dlp
+google-genai
